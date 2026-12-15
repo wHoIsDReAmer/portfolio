@@ -5,7 +5,7 @@ export interface Album {
 
 	coverUrl: string | null;
 	labelColor?: string;
-	url?: string | null;
+	appleMusicId: string;
 }
 
 export const albums: Album[] = [
@@ -15,6 +15,7 @@ export const albums: Album[] = [
 		year: 2014,
 		coverUrl: 'https://cdn-images.dzcdn.net/images/cover/7d035cf601997dc8150263fd0e1020d8/500x500-000000-80-0-0.jpg',
 		labelColor: '#265569',
+		appleMusicId: '1410619812',
 	},
 	{
 		title: 'CICADA',
@@ -22,6 +23,7 @@ export const albums: Album[] = [
 		year: 2024,
 		coverUrl: 'https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/ad/6f/0d/ad6f0df2-10f1-fcb2-3c27-1bef53525eb5/cover_KM0020485_1.jpg/600x600bb.jpg',
 		labelColor: '#726336',
+		appleMusicId: '1774204325',
 	},
 	{
 		title: 'Misfits',
@@ -29,6 +31,7 @@ export const albums: Album[] = [
 		year: 2023,
 		coverUrl: 'https://cdn-images.dzcdn.net/images/cover/079c2d47ad8a32e750bcc903ec31f7c3/500x500-000000-80-0-0.jpg',
 		labelColor: '#959695',
+		appleMusicId: '1695539221',
 	},
 	{
 		title: 'Lifes Like',
@@ -36,6 +39,7 @@ export const albums: Album[] = [
 		year: 2010,
 		coverUrl: 'https://cdn-images.dzcdn.net/images/cover/99dfc481ca682e73ab8fb06549006723/500x500-000000-80-0-0.jpg',
 		labelColor: '#606e33',
+		appleMusicId: '1609042844',
 	},
 	{
 		title: '2 MANY HOMES 4 1 KID',
@@ -43,6 +47,7 @@ export const albums: Album[] = [
 		year: 2019,
 		coverUrl: 'https://cdn-images.dzcdn.net/images/cover/777c59b847992897d77de6b75de6c2d1/500x500-000000-80-0-0.jpg',
 		labelColor: '#8b0404',
+		appleMusicId: '6784119048',
 	},
 	{
 		title: 'The Forbidden World',
@@ -50,6 +55,7 @@ export const albums: Album[] = [
 		year: 2007,
 		coverUrl: 'https://cdn-images.dzcdn.net/images/cover/ff97594be6d43426889fa2986a1ff386/500x500-000000-80-0-0.jpg',
 		labelColor: '#573a38',
+		appleMusicId: '271343170',
 	},
 	{
 		title: 'Enfant terrible',
@@ -57,6 +63,7 @@ export const albums: Album[] = [
 		year: 2024,
 		coverUrl: 'https://cdn-images.dzcdn.net/images/cover/3185fdf6a46aeaf85e210cbf705be053/500x500-000000-80-0-0.jpg',
 		labelColor: '#3f734f',
+		appleMusicId: '1733602882',
 	},
 	{
 		title: '선인장화 : MALIK THE CACTUS FLOWER',
@@ -64,6 +71,7 @@ export const albums: Album[] = [
 		year: 2020,
 		coverUrl: 'https://cdn-images.dzcdn.net/images/cover/c2b544936ca4a2ba65cc9963d7247710/500x500-000000-80-0-0.jpg',
 		labelColor: '#9e6e4b',
+		appleMusicId: '1671067722',
 	},
 	{
 		title: '살아숨셔 4',
@@ -71,6 +79,7 @@ export const albums: Album[] = [
 		year: 2025,
 		coverUrl: 'https://cdn-images.dzcdn.net/images/cover/cd6c03c761f32c4889253aba9ff39a4a/500x500-000000-80-0-0.jpg',
 		labelColor: '#99b9d6',
+		appleMusicId: '1819851268',
 	},
 	{
 		title: 'LANGUAGE',
@@ -78,6 +87,7 @@ export const albums: Album[] = [
 		year: 2018,
 		coverUrl: 'https://cdn-images.dzcdn.net/images/cover/19e1824f7e954fd2ea248cc47c79c6ab/500x500-000000-80-0-0.jpg',
 		labelColor: '#454a47',
+		appleMusicId: '1569396054',
 	},
 	{
 		title: 'ANIMAL FKRY',
@@ -85,6 +95,7 @@ export const albums: Album[] = [
 		year: 2025,
 		coverUrl: 'https://cdn-images.dzcdn.net/images/cover/0407c0fad7f0b469eec2f0a4c527579c/500x500-000000-80-0-0.jpg',
 		labelColor: '#b4bbba',
+		appleMusicId: '1798365660',
 	},
 	{
 		title: 'ㅠㅠ',
@@ -92,6 +103,7 @@ export const albums: Album[] = [
 		year: 2022,
 		coverUrl: 'https://cdn-images.dzcdn.net/images/cover/f160750e9625cf790a1fe1a38fb83915/500x500-000000-80-0-0.jpg',
 		labelColor: '#f1977e',
+		appleMusicId: '1616816330',
 	},
 	{
 		title: '천재지변',
@@ -99,6 +111,7 @@ export const albums: Album[] = [
 		year: 2022,
 		coverUrl: 'https://cdn-images.dzcdn.net/images/cover/d58f511607bb417746bfbfde77b9bd24/500x500-000000-80-0-0.jpg',
 		labelColor: '#30435e',
+		appleMusicId: '1644032450',
 	},
 	{
 		title: '4 the Youth',
@@ -106,6 +119,7 @@ export const albums: Album[] = [
 		year: 2018,
 		coverUrl: 'https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a2/9f/a9/a29fa9f2-f9a7-6e9c-8a96-0e0fd8774cad/cover_KM0020966_1.jpg/600x600bb.jpg',
 		labelColor: '#7ea4c4',
+		appleMusicId: '1804640223',
 	},
 	{
 		title: '노비츠키',
@@ -113,6 +127,7 @@ export const albums: Album[] = [
 		year: 2023,
 		coverUrl: 'https://cdn-images.dzcdn.net/images/cover/5206c2f0ff49e2b3d34ee1504f7cb1bf/500x500-000000-80-0-0.jpg',
 		labelColor: '#9da2ad',
+		appleMusicId: '1694479639',
 	},
 	{
 		title: '가로사옥',
@@ -120,5 +135,38 @@ export const albums: Album[] = [
 		year: 2020,
 		coverUrl: 'https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/19/4d/d2/194dd20f-8f0d-d14f-2e91-6e9a4e3ab86f/cover_-_resized.jpg/600x600bb.jpg',
 		labelColor: '#303347',
+		appleMusicId: '1525166402',
+	},
+	{
+		title: '데카당',
+		artist: '데카당',
+		year: 2018,
+		coverUrl: 'https://image.bugsm.co.kr/album/images/500/201697/20169780.jpg',
+		labelColor: '#666666',
+		appleMusicId: '1391013103',
+	},
+	{
+		title: 'RAGE BAITS',
+		artist: '데카당',
+		year: 2026,
+		coverUrl: 'https://image.bugsm.co.kr/album/images/500/41494/4149450.jpg',
+		labelColor: '#784b3d',
+		appleMusicId: '6777897742',
+	},
+	{
+		title: '아름8',
+		artist: '아라흔 & MPT',
+		year: 2026,
+		coverUrl: 'https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/0b/be/99/0bbe994a-06cf-c9e4-b46f-44df223c7c34/8800370422301.jpg/600x600bb.jpg',
+		labelColor: '#8e9bad',
+		appleMusicId: '6779159591',
+	},
+	{
+		title: 'Trapstar Lifestyle',
+		artist: '랍온어비트',
+		year: 2023,
+		coverUrl: 'https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/05/00/36/0500367e-1d49-25d9-95b4-153fe0bee7b0/Cover_lobonabeat_Trapstar_Lifestyle.jpg/600x600bb.jpg',
+		labelColor: '#a96136',
+		appleMusicId: '1676408730',
 	},
 ];
