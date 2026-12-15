@@ -66,7 +66,7 @@
         </div>
 
         <h3>프로젝트 설명</h3>
-        <p class="prose">{@html project.description}</p>
+        <p class="prose">{project.description}</p>
 
         {#if project.learnedThing?.length}
           <h3>배운 점</h3>
